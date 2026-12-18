@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turja Saha — Personal Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Turja Saha, BSc in Computer Science & Engineering student at Daffodil International University, educator, and problem solver based in Mirpur-1, Dhaka."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Turja Saha Home">
+        <span class="brand-badge" aria-hidden="true">T</span>
+        <span class="brand-name">Turja</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Picto-inspired split layout + 3 stat cards) -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-purple" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-mint" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-pink" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Mirpur-1, Dhaka &middot; Bangladesh
+          </p>
+          <h1 class="hero-title">
+            Hello, I&rsquo;m<br />
+            <span class="hero-title-accent">Turja Saha</span>
+          </h1>
+          <p class="hero-subtitle">
+            I&rsquo;m a <mark class="text-highlight">CSE Undergraduate</mark> at Daffodil
+            International University and an <mark class="text-highlight">Educator</mark> with 5
+            years of teaching experience. I strive to grow in computing and research through
+            determination, analytical thinking, and hard work.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Say Hello!
+            </a>
+            <button type="button" class="btn btn-outline print-btn" id="printCvBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Print / Save CV
+            </button>
+          </div>
+
+          <div class="hero-stats" role="list" aria-label="Key highlights">
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">5 Y.</span>
+              <span class="stat-label">Teaching Experience</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">5.00</span>
+              <span class="stat-label">HSC &amp; SSC GPA</span>
+            </div>
+            <div class="stat-card" role="listitem">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Notable Awards</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <img
+              src="assets/turja-portrait.jpg?v=2"
+              alt="Portrait photo of Turja Saha"
+              class="portrait-img"
+              width="864"
+              height="1152"
+            />
+            <div class="portrait-caption">
+              <span class="portrait-pill">
+                <span class="pill-dot" aria-hidden="true"></span>
+                BSc in CSE &middot; 2024&ndash;2027
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overlapping About Card (Signature Picto floating card) -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-card reveal">
+          <div class="about-media">
+            <div class="about-frame">
+              <img
+                src="assets/turja-portrait.jpg?v=2"
+                alt="Turja Saha headshot"
+                class="about-img"
+                width="864"
+                height="1152"
+              />
+            </div>
+
+            <div class="about-social-bar" aria-label="Quick contact links">
+              <a
+                href="mailto:turja242-15-714@diu.edu.bd"
+                class="social-pill"
+                aria-label="Send email to Turja Saha"
+                title="Email Turja"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </a>
+              <a
+                href="tel:+8801777014475"
+                class="social-pill"
+                aria-label="Call Turja Saha"
+                title="Call +880 1777-014475"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </a>
+              <button
+                type="button"
+                class="social-pill copy-email-btn"
+                data-email="turja242-15-714@diu.edu.bd"
+                aria-label="Copy email address"
+                title="Copy email address"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+              </button>
+              <a
+                href="#contact"
+                class="social-pill"
+                aria-label="Jump to location and contact form"
+                title="Mirpur-1, Dhaka"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-body">
+            <span class="section-tag">About Me</span>
+            <h2 class="section-title">
+              Driven by Curiosity in Computing &amp; Research
+            </h2>
+            <p class="about-text">
+              Pursuing a challenging career and being part of a progressive organization will allow
+              me to enhance my knowledge and skills and reach the pinnacle in the computing and
+              research field with sheer determination, dedication, and hard work.
+            </p>
+            <p class="about-text">
+              Originally from <strong>Khulna</strong> and currently based in
+              <strong>Mirpur-1, Dhaka</strong>, I earned perfect <strong>5.00 GPAs</strong> in
+              both SSC and HSC before starting my BSc in Computer Science and Engineering at
+              Daffodil International University. Alongside my studies, I teach and explore
+              meaningful opportunities on online platforms.
+            </p>
+
+            <div class="about-meta-grid">
+              <div class="about-meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Mirpur-1, Dhaka (Hometown: Khulna)</span>
+              </div>
+              <div class="about-meta-item">
+                <span class="meta-label">Languages</span>
+                <span class="meta-value">Bengali (Native), English, Hindi</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a href="#achievements" class="btn btn-primary">My Achievements</a>
+              <a href="#contact" class="btn btn-outline">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                Get in Touch
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section (Picto's split summary + stacked process cards) -->
+    <section class="section section-muted" id="education">
+      <div class="container split-layout">
+        <div class="split-intro reveal">
+          <span class="section-tag">Academic Qualification</span>
+          <h2 class="section-title">Education Journey</h2>
+          <p class="section-lead">
+            A consistent science and engineering foundation built across respected institutions in
+            Khulna and Dhaka &mdash; graduating with full GPAs in both secondary and higher
+            secondary levels.
+          </p>
+          <div class="education-summary-pill">
+            <strong>Current Focus:</strong> BSc in Computer Science &amp; Engineering (Expecting 2027)
+          </div>
+        </div>
+
+        <div class="timeline-cards">
+          <article class="edu-card reveal">
+            <div class="edu-index">01</div>
+            <div class="edu-content">
+              <div class="edu-header">
+                <h3>BSc in Computer Science &amp; Engineering</h3>
+                <span class="badge badge-purple">Ongoing &middot; 2024&ndash;2027</span>
+              </div>
+              <p class="edu-school">Daffodil International University, Dhaka</p>
+              <p class="edu-detail">
+                Session 2024&ndash;27 &middot; Expected graduation in 2027. Building core
+                strengths in programming, problem-solving, and computing research.
+              </p>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-index">02</div>
+            <div class="edu-content">
+              <div class="edu-header">
+                <h3>Higher Secondary Certificate (HSC)</h3>
+                <span class="badge badge-soft">GPA 5.00</span>
+              </div>
+              <p class="edu-school">Govt. M.M. City College, Khulna</p>
+              <p class="edu-detail">
+                Science discipline &middot; Session 2019&ndash;21 &middot; Passing year 2022.
+              </p>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-index">03</div>
+            <div class="edu-content">
+              <div class="edu-header">
+                <h3>Secondary School Certificate (SSC)</h3>
+                <span class="badge badge-soft">GPA 5.00</span>
+              </div>
+              <p class="edu-school">Saint Joseph&rsquo;s High School, Khulna</p>
+              <p class="edu-detail">
+                Science discipline &middot; Session 2017&ndash;19 &middot; Passing year 2020.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (Picto's crisp cards with filter tabs) -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Skills &amp; Languages</h2>
+          <p class="section-lead center">
+            A balanced mix of technical fundamentals, analytical ability, communication skills, and
+            multilingual fluency.
+          </p>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="technical" role="tab" aria-selected="false">Academic &amp; Tech</button>
+            <button type="button" class="filter-tab" data-filter="soft" role="tab" aria-selected="false">Extracurricular</button>
+            <button type="button" class="filter-tab" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-card reveal" data-category="technical">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Programming Languages</h3>
+            <p>Foundational programming and web markup using <strong>HTML, C, and C++</strong>.</p>
+            <div class="chip-row">
+              <span class="chip">HTML</span>
+              <span class="chip">C</span>
+              <span class="chip">C++</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="technical">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+              </svg>
+            </div>
+            <h3>Data Analysis in MS Excel</h3>
+            <p>Structuring spreadsheets, organizing records, and performing analytical evaluations in Excel.</p>
+            <div class="chip-row">
+              <span class="chip">MS Excel</span>
+              <span class="chip">Data Analysis</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="technical">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </div>
+            <h3>Microsoft Office</h3>
+            <p>Clear documentation, academic reporting, and structured presentations across MS Office tools.</p>
+            <div class="chip-row">
+              <span class="chip">MS Word</span>
+              <span class="chip">PowerPoint</span>
+              <span class="chip">Office Suite</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="soft">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+            </div>
+            <h3>Problem-Solving &amp; Analytical Thinking</h3>
+            <p>Breaking complex challenges into logical steps, shaped by mathematics competitions and CSE study.</p>
+            <div class="chip-row">
+              <span class="chip">Problem-solving</span>
+              <span class="chip">Analytical Thinking</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="soft">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </div>
+            <h3>Communication Skills</h3>
+            <p>Explaining concepts clearly and collaborating effectively, refined through 5 years of teaching.</p>
+            <div class="chip-row">
+              <span class="chip">Communication</span>
+              <span class="chip">Teaching</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="soft">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3>Time Management &amp; Organizing</h3>
+            <p>Balancing university coursework, teaching responsibilities, and event organizing activities smoothly.</p>
+            <div class="chip-row">
+              <span class="chip">Time Management</span>
+              <span class="chip">Event Organizing</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Language Proficiency Strip -->
+        <div class="languages-card reveal" id="languagesBlock" data-category="languages">
+          <div class="languages-header">
+            <h3>Language Proficiency</h3>
+            <p>Comfortable communicating across Bengali, English, and Hindi.</p>
+          </div>
+          <div class="language-list">
+            <div class="language-item">
+              <div class="lang-row">
+                <span class="lang-name">Bengali</span>
+                <span class="lang-level">Native</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Bengali fluency">
+                <div class="progress-fill" style="--progress: 100%"></div>
+              </div>
+            </div>
+            <div class="language-item">
+              <div class="lang-row">
+                <span class="lang-name">English</span>
+                <span class="lang-level">Fluent</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="English fluency">
+                <div class="progress-fill" style="--progress: 90%"></div>
+              </div>
+            </div>
+            <div class="language-item">
+              <div class="lang-row">
+                <span class="lang-name">Hindi</span>
+                <span class="lang-level">Moderately Fluent</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Hindi fluency">
+                <div class="progress-fill" style="--progress: 65%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section (Picto's 3-column Portfolio card grid) -->
+    <section class="section section-muted" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Milestones</span>
+          <h2 class="section-title">Awards &amp; Achievements</h2>
+          <p class="section-lead center">
+            Highlights spanning software development certification, mathematics competition, and
+            national-level youth sports.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <div class="achievement-art art-purple" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="270" cy="30" r="70" fill="rgba(255,255,255,0.12)" />
+                <circle cx="50" cy="160" r="55" fill="rgba(255,255,255,0.09)" />
+                <rect x="85" y="42" width="150" height="96" rx="14" fill="rgba(255,255,255,0.95)" />
+                <circle cx="160" cy="80" r="22" fill="#F4E9FF" />
+                <path d="M150 80L157 87L172 72" stroke="#9929FB" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="115" y="112" width="90" height="8" rx="4" fill="#E6D2FA" />
+              </svg>
+            </div>
+            <div class="achievement-body">
+              <div class="achievement-meta">
+                <span class="achievement-cat">Certification</span>
+                <span class="achievement-year">2019</span>
+              </div>
+              <h3>Google Software Development</h3>
+              <p>Basic software development certification earned from Google in 2019.</p>
+              <button
+                type="button"
+                class="btn-link open-modal-btn"
+                data-title="Basic Software Development Certification"
+                data-year="2019"
+                data-category="Certification"
+                data-org="Google"
+                data-description="Completed a basic software development certification from Google in 2019, building an early foundation in software concepts and structured thinking ahead of university CSE studies."
+              >
+                View Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="achievement-art art-indigo" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="280" cy="150" r="75" fill="rgba(255,255,255,0.12)" />
+                <rect x="40" y="25" width="40" height="40" rx="10" transform="rotate(15 40 25)" fill="rgba(255,255,255,0.15)" />
+                <polygon points="160,34 218,136 102,136" fill="rgba(255,255,255,0.92)" />
+                <circle cx="160" cy="100" r="18" fill="#E6E9FF" />
+                <path d="M151 94H169M154 94V108M166 94V108" stroke="#5B3FF7" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="achievement-body">
+              <div class="achievement-meta">
+                <span class="achievement-cat">Academics</span>
+                <span class="achievement-year">2018</span>
+              </div>
+              <h3>Mathematics Olympiad</h3>
+              <p>Certified Mathematics Olympiad achiever, reflecting strong analytical problem-solving.</p>
+              <button
+                type="button"
+                class="btn-link open-modal-btn"
+                data-title="Certified Mathematics Olympiad"
+                data-year="2018"
+                data-category="Academics"
+                data-org="Mathematics Olympiad"
+                data-description="Recognized as a certified Mathematics Olympiad achiever in 2018, reinforcing quantitative reasoning, logical deduction, and composure under analytical challenges."
+              >
+                View Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal">
+            <div class="achievement-art art-teal" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="70" cy="40" r="60" fill="rgba(255,255,255,0.14)" />
+                <circle cx="260" cy="150" r="55" fill="rgba(255,255,255,0.12)" />
+                <circle cx="160" cy="90" r="46" fill="rgba(255,255,255,0.95)" />
+                <path d="M126 58C144 76 144 104 126 122" stroke="#9929FB" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round" />
+                <path d="M194 58C176 76 176 104 194 122" stroke="#9929FB" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="achievement-body">
+              <div class="achievement-meta">
+                <span class="achievement-cat">Sports</span>
+                <span class="achievement-year">2017</span>
+              </div>
+              <h3>National-Level Cricketer (U-14)</h3>
+              <p>Competed at the national level in Under-14 cricket, building teamwork and discipline.</p>
+              <button
+                type="button"
+                class="btn-link open-modal-btn"
+                data-title="National-Level Cricketer (U-14)"
+                data-year="2017"
+                data-category="Sports"
+                data-org="Under-14 Cricket"
+                data-description="Played cricket at the national level in the Under-14 category in 2017 &mdash; cultivating discipline, resilience, teamwork, and effective time management."
+              >
+                View Details
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Personal Interests -->
+    <section class="section" id="experience">
+      <div class="container split-layout">
+        <div class="exp-highlight-card reveal">
+          <span class="section-tag">Experience</span>
+          <div class="exp-years">5 Years</div>
+          <h2 class="exp-title">Teaching Experience</h2>
+          <p class="exp-text">
+            I have <strong>5 years of teaching experience</strong>, helping learners grasp ideas
+            clearly through structured explanation, patience, and organized study habits. Teaching
+            has sharpened both my communication skills and my ability to break down unfamiliar
+            topics into understandable steps.
+          </p>
+          <div class="chip-row">
+            <span class="chip">Clear Explanation</span>
+            <span class="chip">Mentoring</span>
+            <span class="chip">Time Management</span>
+          </div>
+        </div>
+
+        <div class="interests-panel reveal">
+          <span class="section-tag">Beyond Academics</span>
+          <h2 class="section-title">Interests &amp; Hobbies</h2>
+          <p class="section-lead">
+            Outside classes and teaching, here is what keeps me curious, creative, and focused.
+          </p>
+
+          <div class="interests-grid">
+            <div class="interest-item">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                  <circle cx="12" cy="13" r="4" />
+                </svg>
+              </div>
+              <div>
+                <h3>Photography</h3>
+                <p>Noticing light, framing, and everyday stories through the lens.</p>
+              </div>
+            </div>
+
+            <div class="interest-item">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Reading Comics</h3>
+                <p>Enjoying visual storytelling, creativity, and world-building.</p>
+              </div>
+            </div>
+
+            <div class="interest-item">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Online Platforms</h3>
+                <p>Exploring ways to build and contribute something meaningful online alongside study.</p>
+              </div>
+            </div>
+
+            <div class="interest-item">
+              <div class="interest-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Recharge &amp; Solitude</h3>
+                <p>Valuing quiet alone time and good rest to stay sharp and balanced.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Picto Dark Navy CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-inner reveal">
+        <h2>Have an opportunity or idea to discuss?</h2>
+        <p>
+          Whether it relates to computing, research, tutoring, or an online collaboration, I would
+          be glad to hear from you.
+        </p>
+        <a href="#contact" class="btn btn-primary btn-lg">
+          Let&rsquo;s Connect
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact Card Section (Picto elevated white card) -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <h2 class="section-title">Let&rsquo;s get in touch</h2>
+            <p class="contact-lead">
+              Feel free to reach out via email, phone, or the message form for academic, teaching,
+              or collaboration inquiries.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Address</span>
+                  <span class="contact-value">Mirpur-1, Dhaka, Bangladesh</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </div>
+                <div class="contact-value-wrap">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:turja242-15-714@diu.edu.bd" class="contact-value">
+                    turja242-15-714@diu.edu.bd
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  class="mini-copy-btn copy-email-btn"
+                  data-email="turja242-15-714@diu.edu.bd"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+8801777014475" class="contact-value">+880 1777-014475</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <p class="form-note">
+              This form prepares a message ready to send via your default email app.
+            </p>
+            <div class="form-field">
+              <label for="senderName">Name *</label>
+              <input type="text" id="senderName" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-field">
+              <label for="senderEmail">Email *</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-field">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Collaboration, tutoring, or inquiry" />
+            </div>
+            <div class="form-field">
+              <label for="senderMessage">Message *</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Slate Footer (Signature Picto footer) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-badge" aria-hidden="true">T</span>
+        <span class="brand-name">Turja</span>
+      </a>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="footer-copy">&copy; 2026 Turja Saha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Achievement Details Modal -->
+  <div class="modal-backdrop" id="achievementModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-meta">
+        <span class="badge badge-purple" id="modalCategory">Category</span>
+        <span class="achievement-year" id="modalYear">Year</span>
+      </div>
+      <h3 class="modal-title" id="modalTitle">Achievement Title</h3>
+      <p class="modal-org" id="modalOrg">Organization</p>
+      <p class="modal-description" id="modalDescription"></p>
+      <button type="button" class="btn btn-primary btn-sm" id="modalDoneBtn">Close</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
